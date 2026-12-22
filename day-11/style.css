@@ -1,0 +1,24 @@
+#title{
+    color:red;
+}
+.heading{
+    color:green;
+}
+h1{
+    color:blue;
+}
+ h1{
+    color:purple;
+ }
+ body{
+    color:blue ;
+    font-family:arial, sans-serif ;
+    border:2px solid black ;
+ }
+ /*
+ Specificity scores:
+
+ #title=0,1,0,0
+ .heading=0,0,1,0
+ h1=0,0,0,1
+ */
