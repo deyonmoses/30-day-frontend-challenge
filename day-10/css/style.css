@@ -1,0 +1,16 @@
+body{
+    background-color: #f4f7fb;
+}
+h2{
+    color:purple;
+}
+.extra{
+    background-color: yellow;
+    color:black;
+}
+#special-heading{ color: orange; fomt: size 30px;
+}
+h1,h3{
+    color:#0b2a6b;
+}
+
